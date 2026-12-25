@@ -230,7 +230,7 @@
   $('kosong').onclick = function () { $('q').value = ''; $('sp').value = ''; $('adaAudio').checked = false; unitPilih = ''; lukis(); };
 
   function laluan() {
-    var m = location.hash.replace('#', '').split('/'), t = D[m[0]] ? m[0] : tahunAda[0];
+    var m = location.hash.replace('#', '').split('/'), t = tahunAda.indexOf(m[0]) >= 0 ? m[0] : tahunAda[0];
     if (t !== tahun) setTahun(t);
     var p = m[1] && cariHal(+m[1]);
     if (p) buka(p); else if (kini) tutup();

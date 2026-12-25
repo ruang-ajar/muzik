@@ -2,6 +2,8 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Irama Ceria: bahan PdP Muzik</title>
@@ -13,7 +15,7 @@
   <header>
     <div class="kepala">
       <div>
-        <a href="../index.html" style="color:#fff">← Semua subjek</a>
+        <a class="balik" href="../">← Semua subjek</a>
         <h1>Irama Ceria</h1>
         <p>Pilih halaman, papar kepada murid, mainkan audio, cetak.</p>
       </div>
@@ -69,7 +71,7 @@
 <div id="kertas" aria-hidden="true"></div>
 <audio id="audio" preload="none"></audio>
 <script src="data.js"></script>
-<script>if(!window.IRAMA){document.getElementById("gagal").hidden=false;document.getElementById("app").hidden=true}</script>
+<script src="gagal.js"></script>
 <noscript><p>Buka index.html dalam Safari atau Chrome.</p></noscript>
 <script src="app.js"></script>
 </body>
