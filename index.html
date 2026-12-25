@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Irama Ceria: bahan PdP Muzik</title>
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<p id="gagal" hidden>Halaman tidak dapat dimuatkan. Tutup tetingkap ini, buka folder <b>Laman Irama Ceria</b> dalam Finder, kemudian dwiklik <b>index.html</b>. Jangan pindahkan index.html keluar dari folder itu.</p>
+<div id="app">
+  <header>
+    <div class="kepala">
+      <div>
+        <a href="../index.html" style="color:#fff">← Semua subjek</a>
+        <h1>Irama Ceria</h1>
+        <p>Pilih halaman, papar kepada murid, mainkan audio, cetak.</p>
+      </div>
+      <nav id="tahun" aria-label="Tahun"></nav>
+    </div>
+    <div class="cari">
+      <label class="medan besar">Cari tajuk, lagu atau alat
+        <input id="q" type="search" placeholder="contoh: kompang, Rasa Sayang, 2.2.1" autocomplete="off"></label>
+      <label class="medan besar">Standard Pembelajaran
+        <select id="sp"></select></label>
+      <label class="semak"><input id="adaAudio" type="checkbox"> Ada audio sahaja</label>
+    </div>
+    <div id="unit" role="group" aria-label="Kemahiran"></div>
+  </header>
+  <main>
+    <div class="ringkas"><p id="kira" aria-live="polite"></p><button id="kosong" class="pautan" hidden>Kosongkan carian</button></div>
+    <div id="senarai"></div>
+    <section class="guru"><h2>Bahan guru</h2><div id="bahan"></div></section>
+  </main>
+  <div id="troli" hidden>
+    <span id="troliKira"></span>
+    <button id="troliCetak" class="utama">Cetak</button>
+    <button id="troliBatal">Batal pilihan</button>
+  </div>
+</div>
+
+<div id="papar" hidden>
+  <div id="pentas" tabindex="-1"><img id="gambar" alt=""></div>
+  <aside id="info">
+    <button id="tutup">Kembali ke senarai</button>
+    <p id="iUnit"></p><h2 id="iTajuk"></h2><p id="iMod"></p>
+    <h3>Standard Pembelajaran</h3><ul id="iSp"></ul>
+    <h3 id="iPenH">Pendekatan</h3><p id="iPen"></p>
+    <p id="iNota"></p>
+    <button id="cetak" class="utama">Cetak halaman ini</button>
+    <a id="skema" target="_blank" rel="noopener">Skema jawapan (guru)</a>
+  </aside>
+  <div id="bar">
+    <div class="kump"><button id="sebelum" aria-label="Halaman sebelum">◀</button><span id="no"></span><button id="lepas" aria-label="Halaman seterusnya">▶</button></div>
+    <div class="kump" id="pemain">
+      <button id="main" class="utama">Main</button>
+      <select id="trek" aria-label="Pilih trek audio"></select>
+      <input id="masa" type="range" min="0" max="1000" value="0" aria-label="Kedudukan audio">
+      <span id="jam">0:00</span>
+      <select id="laju" aria-label="Kelajuan"><option value="0.5">Sangat perlahan</option><option value="0.75">Perlahan</option><option value="1" selected>Tempo biasa</option></select>
+      <label class="semak"><input id="ulang" type="checkbox"> Ulang</label>
+    </div>
+    <span id="ralatAudio" role="alert" hidden></span>
+    <span id="tiadaAudio">Tiada audio untuk halaman ini</span>
+    <div class="kump"><button id="zumK" aria-label="Kecilkan halaman">−</button><button id="zumAsal" title="Muatkan seluruh halaman">100%</button><button id="zumB" aria-label="Besarkan halaman">+</button><button id="penuh">Skrin penuh</button></div>
+  </div>
+</div>
+<div id="kertas" aria-hidden="true"></div>
+<audio id="audio" preload="none"></audio>
+<script src="data.js"></script>
+<script>if(!window.IRAMA){document.getElementById("gagal").hidden=false;document.getElementById("app").hidden=true}</script>
+<noscript><p>Buka index.html dalam Safari atau Chrome.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
